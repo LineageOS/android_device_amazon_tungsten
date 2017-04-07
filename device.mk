@@ -17,7 +17,8 @@ TARGET_SCREEN_WIDTH := 1200
 PRODUCT_PACKAGES += \
     FrameworksResOverlayTungsten \
     SettingsProviderOverlayTungsten \
-    SystemUIOverlayTungsten
+    SystemUIOverlayTungsten \
+    WifiOverlayTungsten
 
 # Pen
 PRODUCT_PACKAGES += \
